@@ -1,0 +1,50 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="scriptfortask.js"></script>
+    <title>Task 11</title>
+</head>
+<body>
+    <h2>Image Gallery</h2>
+<div id="gallery">
+  <img src="images.jpeg" class="thumb">
+  <img src="images.jpeg" class="thumb">
+  <img src="images.jpeg" class="thumb">
+</div>
+
+<div id="preview" style="margin-top:20px; display:none;">
+  <img id="largeImage" src="350z.jpeg" alt="Preview" style="width:300px;">
+</div><h2>Accordion Menu</h2>
+<div class="accordion">
+  <h3 class="section">Section 1</h3>
+  <div class="content">This is content 1</div>
+
+  <h3 class="section">Section 2</h3>
+  <div class="content">This is content 2</div>
+
+  <h3 class="section">Section 3</h3>
+  <div class="content">This is content 3</div>
+</div>
+
+<style>
+  .section { cursor: pointer; background:#eee; padding:10px; margin-top:5px; }
+  .content { display:none; padding:10px; background:#fafafa; border:1px solid #ccc; }
+</style>
+
+<h2>Bouncing Ball</h2>
+<button id="startBounce">Start</button>
+<div id="ball"></div>
+
+<style>
+  #ball {
+    width: 60px; height: 60px;
+    background: crimson; border-radius: 50%;
+    position: relative; top: 20px;
+  }
+</style>
+
+
+</body>
+</html>
